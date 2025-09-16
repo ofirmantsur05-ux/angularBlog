@@ -1,0 +1,12 @@
+footer {
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  padding: 15px 30px;
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 0 0 6px 6px;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+}
